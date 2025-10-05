@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does CPU stand for?",
+      "options": {
+        "A": "Central Processing Unit",
+        "B": "Computer Processing Unit",
+        "C": "Central Program Unit",
+        "D": "Computer Program Unit"
+      },
+      "correct": "A",
+      "explanation": "CPU stands for Central Processing Unit, the main processor in a computer."
+    },
+    {
+      "id": 2,
+      "question": "Which programming language is known for its use in web development and is often called the 'language of the web'?",
+      "options": {
+        "A": "Python",
+        "B": "JavaScript",
+        "C": "Java",
+        "D": "C++"
+      },
+      "correct": "B",
+      "explanation": "JavaScript is the primary language for web development and runs in browsers."
+    },
+    {
+      "id": 3,
+      "question": "What is the time complexity of binary search on a sorted array?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(log n)",
+        "C": "O(n²)",
+        "D": "O(1)"
+      },
+      "correct": "B",
+      "explanation": "Binary search has O(log n) time complexity because it halves the search space each iteration."
+    },
+    {
+      "id": 4,
+      "question": "Which data structure follows the LIFO (Last In, First Out) principle?",
+      "options": {
+        "A": "Queue",
+        "B": "Stack",
+        "C": "Array",
+        "D": "Linked List"
+      },
+      "correct": "B",
+      "explanation": "A stack follows LIFO - the last element added is the first one removed."
+    },
+    {
+      "id": 5,
+      "question": "What does HTTP stand for?",
+      "options": {
+        "A": "HyperText Transfer Protocol",
+        "B": "High Transfer Text Protocol",
+        "C": "Home Transfer Text Protocol",
+        "D": "HyperText Transport Protocol"
+      },
+      "correct": "A",
+      "explanation": "HTTP stands for HyperText Transfer Protocol, the foundation of data communication on the web."
+    },
+    {
+      "id": 6,
+      "question": "Which of the following is NOT a programming paradigm?",
+      "options": {
+        "A": "Object-Oriented Programming",
+        "B": "Functional Programming",
+        "C": "Procedural Programming",
+        "D": "Linear Programming"
+      },
+      "correct": "D",
+      "explanation": "Linear Programming is a mathematical optimization method, not a programming paradigm."
+    },
+    {
+      "id": 7,
+      "question": "What is the primary purpose of version control systems like Git?",
+      "options": {
+        "A": "To compile code",
+        "B": "To track changes in code over time",
+        "C": "To debug programs",
+        "D": "To run tests"
+      },
+      "correct": "B",
+      "explanation": "Version control systems like Git track changes in code over time, allowing collaboration and history."
+    },
+    {
+      "id": 8,
+      "question": "Which protocol is used for secure communication over the internet?",
+      "options": {
+        "A": "HTTP",
+        "B": "FTP",
+        "C": "HTTPS",
+        "D": "SMTP"
+      },
+      "correct": "C",
+      "explanation": "HTTPS (HTTP Secure) uses encryption to provide secure communication over the internet."
+    },
+    {
+      "id": 9,
+      "question": "What does API stand for?",
+      "options": {
+        "A": "Application Programming Interface",
+        "B": "Advanced Programming Interface",
+        "C": "Automated Programming Interface",
+        "D": "Application Process Interface"
+      },
+      "correct": "A",
+      "explanation": "API stands for Application Programming Interface, a set of rules for software components to communicate."
+    },
+    {
+      "id": 10,
+      "question": "Which sorting algorithm has the best average-case time complexity?",
+      "options": {
+        "A": "Bubble Sort",
+        "B": "Selection Sort",
+        "C": "Quick Sort",
+        "D": "Insertion Sort"
+      },
+      "correct": "C",
+      "explanation": "Quick Sort has O(n log n) average-case time complexity, which is optimal for comparison-based sorting."
+    },
+    {
+      "id": 11,
+      "question": "What is the main advantage of using a database over storing data in files?",
+      "options": {
+        "A": "Faster file access",
+        "B": "Built-in data integrity, querying, and concurrency control",
+        "C": "Smaller storage requirements",
+        "D": "Easier backup procedures"
+      },
+      "correct": "B",
+      "explanation": "Databases provide ACID properties, query languages, and concurrency control that files don't offer."
+    },
+    {
+      "id": 12,
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": {
+        "A": "<link>",
+        "B": "<a>",
+        "C": "<href>",
+        "D": "<url>"
+      },
+      "correct": "B",
+      "explanation": "The <a> tag creates hyperlinks in HTML, with the href attribute specifying the URL."
+    },
+    {
+      "id": 13,
+      "question": "What does CSS stand for?",
+      "options": {
+        "A": "Computer Style Sheets",
+        "B": "Creative Style Sheets",
+        "C": "Cascading Style Sheets",
+        "D": "Colorful Style Sheets"
+      },
+      "correct": "C",
+      "explanation": "CSS stands for Cascading Style Sheets, used to style HTML elements."
+    },
+    {
+      "id": 14,
+      "question": "Which of the following is a NoSQL database?",
+      "options": {
+        "A": "MySQL",
+        "B": "PostgreSQL",
+        "C": "MongoDB",
+        "D": "SQLite"
+      },
+      "correct": "C",
+      "explanation": "MongoDB is a popular NoSQL document database, while the others are relational databases."
+    },
+    {
+      "id": 15,
+      "question": "What is the purpose of the 'this' keyword in JavaScript?",
+      "options": {
+        "A": "To create a new object",
+        "B": "To refer to the current object context",
+        "C": "To declare a variable",
+        "D": "To import a module"
+      },
+      "correct": "B",
+      "explanation": "The 'this' keyword in JavaScript refers to the current object context or execution context."
+    }
+  ]
+}
